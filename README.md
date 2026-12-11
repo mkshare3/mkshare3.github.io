@@ -1,4 +1,4 @@
-### 🚀最后更新时间: 2026-12-11 08:01:25
+### 🚀最后更新时间: 2026-12-11 11:56:05
 
 # Mikasa 免费节点（新手入门：订阅怎么用、免费和付费的区别）
 
@@ -17,7 +17,7 @@
 ### 🚀免费节点订阅链接（各系统常见客户端通用）
 
 ```
-https://IPnZPC.mcsslk.xyz/2be8c92aa9fdccaf6ef02cdfedbf8a6b
+https://gIKIXi.mcsslk.xyz/b2e9c11fb5be8e278f6bba8a39ef1c2c
 ```
 
 ## 新手先看：订阅链接是什么
